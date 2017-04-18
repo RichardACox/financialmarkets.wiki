@@ -1,1 +1,0 @@
-[financial news](http://financials-news.com)
