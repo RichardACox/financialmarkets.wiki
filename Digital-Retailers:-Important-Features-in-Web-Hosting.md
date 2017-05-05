@@ -1,4 +1,4 @@
-<span style="font-weight: 400;">If you are looking to establish your business through an internet website, one of the first things you will need to do is find a web host.  A web host is essentially the company that stores all of your website’s information and makes it available to the world audience.  As you can see, your web host will play a vital role in establish your business and its website and so this is a critical piece of the puzzle when you are ready to get started in these areas.</span>
+<span style="font-weight: 400;">If you are looking to establish your business through an internet website, one of the first things you will need to do is find a web host.  A web host is essentially the company that stores all of your website’s information and </span><a href="https://www.website.com/beginnerguide/webhosting/6/1/what-is-web-hosting?.ws"><b>makes it available to the world audience</b></a>.  As you can see, your web host will play a vital role in establish your business and its website and so this is a critical piece of the puzzle when you are ready to get started in these areas.</span>
 
 <b>Server Features</b>
 
