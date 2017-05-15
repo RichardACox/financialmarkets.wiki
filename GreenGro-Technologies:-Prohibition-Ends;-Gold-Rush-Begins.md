@@ -6,7 +6,7 @@
 
 
 
-<span style="font-weight: 400;">In January 2017, GreenGro expanded its operations with its acquisition of Biodynamics Greenhouse Technologies of Akron, Ohio and appointed John Taylor, former Biodynamics CEO, as Chief Operating Officer of GreenGro. Mister Taylor will work closely with Chief Executive Officer James Haas, who focus on Mergers and Acquisitions.</span>
+<span style="font-weight: 400;">In January 2017, GreenGro expanded its operations with its acquisition of Biodynamics Greenhouse Technologies of Akron, Ohio and appointed John Taylor, former Biodynamics CEO, as Chief Operating Officer of GreenGro. Mister Taylor will work closely with Chief Executive Officer James M. Haas, who focus on Mergers and Acquisitions.</span>
 
 **GreenGro Product Lines**
 
