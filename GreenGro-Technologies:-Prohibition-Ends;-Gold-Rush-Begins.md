@@ -1,6 +1,8 @@
 <span style="font-weight: 400;">When we are looking at the financial markets, there are not many sectors that are poised for growth in ways that are comparable to what is seen in the cannabis industry.  Recent election results have confirmed these trends at the political level, and </span><a href="https://www.washingtonpost.com/news/wonk/wp/2017/03/29/public-support-for-marijuana-legalization-surged-in-2016/?utm_term=.c95b86131db8"><span style="font-weight: 400;">recreational marijuana is now legal for roughly 20%</span></a><span style="font-weight: 400;"> of the US population.</span>
 
-<span style="font-weight: 400;">In November of 2016, California legalized use, sale, and possession of cannabis and cannabis products.  As a result, cannabis stocks like </span><b>GreenGro Technologies, Inc.</b><span style="font-weight: 400;"> (GRNH) hit annual highs in short order. Price spikes like these are creating massive opportunities for investors that are able to gain exposure at these undervalued levels.</span>![](https://preview.ibb.co/mwMe0k/Screenshot_2017_05_15_at_3_34_36_PM.png)
+<span style="font-weight: 400;">In November of 2016, California legalized use, sale, and possession of cannabis and cannabis products.  As a result, cannabis stocks like </span><b>GreenGro Technologies, Inc.</b><span style="font-weight: 400;"> (GRNH) hit annual highs in short order. Price spikes like these are creating massive opportunities for investors that are able to gain exposure at these undervalued levels.</span>![]
+
+**Chart View: GreenGro Technologies (OTCMKTS: GRNH)**![](https://preview.ibb.co/mwMe0k/Screenshot_2017_05_15_at_3_34_36_PM.png)
 
 
 
