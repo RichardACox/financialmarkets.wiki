@@ -8,7 +8,7 @@
 
 <span style="font-weight: 400;">In January 2017, GreenGro expanded its operations with its acquisition of Biodynamics Greenhouse Technologies of Akron, Ohio and appointed John Taylor, former Biodynamics CEO, as Chief Operating Officer of GreenGro. Mister Taylor will focus on Mergers and Acquisitions.</span>
 
-**Product Lines**
+**GreenGro Product Lines**
 
 <a href="https://greengrotech.com/"><span style="font-weight: 400;">GreenGro Technologies</span></a><span style="font-weight: 400;"> sells the things that cannabis suppliers need: grow rooms, greenhouses, and extraction labs. They supply everything to propagate and preserve cannabis products, but not cannabis. Like the general store owners who sold shovels to the 49’ers in the first gold rush, GreenGro intends to profit from the ambition and enthusiasm of eager new suppliers.</span>
 
@@ -20,8 +20,12 @@
 
 <span style="font-weight: 400;">“As the industry continues to expand, so does our corporate vision, and market share,” says </span><b>James M. Haas, CEO</b><span style="font-weight: 400;"> of GreenGro quoted in the Wall Street Journal on March 15th. Further, “To be horizontally diversifying at this stage in the industry continues to prove very lucrative."</span>
 
+**A Look at the Numbers**
+
 <span style="font-weight: 400;">$5,000,000 is about the price to get started with one of GreenGro’s 22,000 cannabis plant facilities. If one has an extra five million laying around in a forgotten passbook checking account, one might take a look. At a dollar a gram one might realize gross revenue in excess of $30,000,000.</span>
+
+![](https://preview.ibb.co/c5LTt5/Screenshot_2017_05_15_at_3_45_18_PM.png)
 
 <span style="font-weight: 400;">GRNH has been trending generally lower since its peak of nearly $.15 just before the election. Over the past two months, it has held in a range between $.05 and $.07. Like others in this industry, GreenGro is “betting on the come.”  Now might be the moment for principal shareholders as a simple return to the previous highs would equate to stock gains of roughly 150%.</span>
 
-<span style="font-weight: 400;">Terry Garrett, a cannabis analyst quoted in the New York Times on April 15, estimates that American consumers spend </span><b>$50 billion per year</b><span style="font-weight: 400;"> on marijuana products. Currently, legal sales are but $7 billion. But history, here, might be the true indicator of what’s to come.  When prohibition ended in the 1930’s, bootleggers went out of business and corporations took over. So too, may it be with the legalization of cannabis and the rise of early corporations like GRNH.</span>
+<span style="font-weight: 400;">Terry Garrett, a cannabis analyst quoted in the New York Times on April 15, estimates that American consumers spend </span><b>$50 billion per year</b><span style="font-weight: 400;"> on marijuana products. Currently, legal sales are but $7 billion. But history, here, might be the true indicator of what’s to come.  When prohibition ended in the 1930’s, bootleggers went out of business and corporations took over. So, too, may it be with the legalization of cannabis and the rise of early corporations like GRNH.</span>
