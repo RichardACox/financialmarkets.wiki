@@ -6,9 +6,6 @@
 
 
 
-<span style="font-weight: 400;">In January 2017, GreenGro expanded its operations with its acquisition of Biodynamics Greenhouse Technologies of Akron, Ohio and appointed John Taylor, former Biodynamics CEO, as Chief Operating Officer of GreenGro. Mister Taylor will work closely with Chief Executive Officer James M. Haas, who will focus on Mergers and Acquisitions.</span>
-
-**GreenGro Product Lines**
 
 <a href="https://greengrotech.com/"><span style="font-weight: 400;">GreenGro Technologies</span></a><span style="font-weight: 400;"> sells the things that cannabis suppliers need: grow rooms, greenhouses, and extraction labs. They supply everything to propagate and preserve cannabis products, but not cannabis. Like the general store owners who sold shovels to the 49’ers in the first gold rush, GreenGro intends to profit from the ambition and enthusiasm of eager new suppliers.</span>
 
