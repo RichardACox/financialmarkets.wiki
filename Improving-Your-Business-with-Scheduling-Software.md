@@ -17,8 +17,8 @@ Once these initial phases are complete, you will need to develop the **[the tool
 **Saving Time, Saving Money**
 
 When thinking about these types of methods for running your business it is important to understand the connections between time and money.  In some sense, it can be argued that time is actually more valuable than money because this is what is needed to cultivate your business and take it to the next level.  Business scheduling software is essential if you are looking to book appointments, arrange school classes, organize meeting rooms, or outsource for external talent.
-Scheduling software tools can help you to automate your major processes in ways that can keep you on alert 24 hours a day, seven days a week. 
-Truly, this is akin to hiring the perfect employee:  one that never makes mistakes, never goes to sleep, and is always guiding your company in the right direction.  So, remember: these are vital tools that cannot be forgotten when defining a proper business strategy.
+
+Scheduling software tools can help you to automate your major processes in ways that can keep you on alert 24 hours a day, seven days a week. Truly, this is akin to hiring the perfect employee:  one that never makes mistakes, never goes to sleep, and is always guiding your company in the right direction.  So, remember: these are vital tools that cannot be forgotten when defining a proper business strategy.
 
 
 
