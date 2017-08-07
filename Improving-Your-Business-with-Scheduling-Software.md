@@ -6,7 +6,7 @@ One of the best examples here can be found in scheduling software which will all
 
 ![](http://cafyne.com/sites/default/files/Publishing-and-Scheduling_0.jpg)
 
-These days, it is far more common for workers to freelance from remote areas.  This means that it can be much more difficult to conduct in-person meeting for people working in the same geographical locations.  This is why instruments like Skype, Go-To-Meeting, and BookBible’s scheduling software tools have taken off and become immensely useful for businesses of all sizes.  These are truly democratic tools that allow small businesses to compete with larger businesses in much more efficient ways.  
+These days, it is far more common for workers to freelance from remote areas.  This means that it can be much more difficult to conduct in-person meeting for people working in the same geographical locations.  This is why instruments like Skype, Go-To-Meeting, and BookBible’s scheduling software tools have taken off and become immensely useful for businesses of all sizes.  These are truly democratic tools that **[allow small businesses to compete](corporateleadership.info)** with larger businesses in much more efficient ways.  
 
 **Entrepreneurs Building Businesses**
 
