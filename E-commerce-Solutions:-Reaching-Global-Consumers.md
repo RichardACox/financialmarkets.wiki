@@ -10,7 +10,9 @@ Fortunately, these types of negative outcomes can be avoided.  And when you put 
 
 **Modeling Industry Leaders**
 
-In the realm of e-commerce, there are some companies that have paved the way forward in ways that can help many other companies in the same industry.  In developing a broad and diverse product line **[this company](http://www.lanyardsusa.com/lanyards/custom-lanyards)** has developed some of the most innovative solutions for reaching a broad base of potential customers in a timely and efficient fashion.   The incredible diversification of product lines is something that will continue to be an absolute necessity in the future as more and more companies are competing for the same business online.  
+In the realm of e-commerce, there are some companies that have paved the way forward in ways that can help many other companies in the same industry.  In developing a broad and diverse product line **[this company](http://www.lanyardsusa.com/lanyards/custom-lanyards)** has developed some of the most innovative solutions for reaching a broad base of potential customers in a timely and efficient fashion.   The incredible diversification of product lines is something that will continue to be an absolute necessity in the future as more and more companies are competing for the same business online. 
+
+![](http://www.cygnet-infotech.com/media/579965/reaching-global-consumers-with-multilingual-websites.jpg) 
 
 In many cases, it is a wise idea to stand on the shoulders of giant and to model some of the tactics that have been employed by the industry leaders that have come before you.  This does not mean that you can simply emulate your competition.  Quite the contrary.  But it does mean that you should assess the trends, and identify what has worked within the industry -- and what has not worked.  This will enable you to construct a suitable plan that works best for the goals of your company.  
 
