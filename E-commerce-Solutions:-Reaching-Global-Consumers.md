@@ -1,4 +1,9 @@
 ![](http://www.marketnext.org/wp-content/uploads/2016/10/Why-E-Commerce-Websites-design-and-decelopment-Are-Important-for-Businesses-atlanta-usa.jpg)
+
+**E commerce Solutions: Reaching Global Consumers**
+
+_**By Richard Cox**_
+
 Recent sales numbers in the world of e-commerce have already surpassed the expectations that were seen just a few short years ago.  These types of trends have put many traditional retailers on the defensive and forced many companies to develop new strategies in terms of the ways that they attempt to reach consumers on a global level.  The rise of companies like Amazon and Alibaba have already shown that the world on consumer sales is quickly changing, and that companies that fail to adapt are likely to fall by the wayside.  
 
 Fortunately, these types of negative outcomes can be avoided.  And when you put your company in a position to adapt to the broader trends that are seen in the market, these types of activities become much easier to accomplish.  This is often as simple as keeping an eye on the strategies that are being enacted by major players in your industry, as a **[constant awareness of the competition](https://www.wsj.com/articles/why-corporate-america-needs-competitive-spirit-1436384494)** is an absolute requirement in order to keep pace with the companies that will be trying to gain market share.
