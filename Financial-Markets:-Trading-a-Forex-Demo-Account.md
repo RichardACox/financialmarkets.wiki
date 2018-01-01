@@ -8,7 +8,7 @@ Since we do not yet know what the dominant financial market trends of 2018 will 
 
 The most important thing to remember whenever you are trading with a **[demo trading account](https://www.home.saxo/products/forex)** is that you are not limited by your account size.  These are virtual funds that you will be using to make your trades and this can help in terms of the added objectivity virtual funds trading can offer.  When you do not need to worry about losing your money, it is easier to construct a trading plan that is based on percentages and tailor made to achieve success over the long term.
 
-In other words, you will eventually be trading with a live account that has a representative size as its amount.  But before this occurs, you will be able to construct a trading plan that is repeatable and able to be used under any market conditions.  That trading strategy would have been refined and maximized using your forex demo trading account.  
+In other words, you will eventually be trading with a live account that has a representative size as its amount.  But before this occurs, you will be able to construct a trading plan that is repeatable and able to **[be used under any market conditions](http://financials-news.com/central-banks-federal-reserve-and-interest-rates/)**.  That trading strategy would have been refined and maximized using your forex demo trading account.  
 
 **Access to Live Markets**
 
