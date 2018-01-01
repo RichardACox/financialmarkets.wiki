@@ -12,7 +12,7 @@ In other words, you will eventually be trading with a live account that has a re
 
 **Access to Live Markets**
 
-Historical market information is great, but it does not fully tell us what is likely to happen in the months and quarters ahead.  And so if you are a trader that is just starting out, it is a good idea to consider using a forex demo account before committing live funds to your trading risk exposure.
+Historical market information is great, but it does not fully tell us what is **[likely to happen in the months and quarters ahead](http://moneyinvestors.info/2016/08/25/options-trading-how-did-brexit-influence-forex-markets/)**.  And so if you are a trader that is just starting out, it is a good idea to consider using a forex demo account before committing live funds to your trading risk exposure.
 
 There is no reason to believe that a certain trading strategy actually works if it has not been tested under live market conditions.  Since you are still in the testing phase, it would also be unwise to risk real funds on a system that has not been rigorously tested with a demo trading account.
 
