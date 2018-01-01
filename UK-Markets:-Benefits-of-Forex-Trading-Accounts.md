@@ -14,7 +14,7 @@ The best **[forex trading account UK](https://www.home.saxo/en-gb/products/forex
 
 **Investment Diversification in Assets**
 
-Investors should always be looking to achieve diversification in assets whenever long term investment ideas are being implemented.  So this will mean that an investor is protected from market shocks in other areas (i.e. gold or stock markets).  
+Investors should always be looking to achieve diversification in assets **[whenever long term investment ideas](http://financials-news.com/central-banks-federal-reserve-and-interest-rates/)** are being implemented.  So this will mean that an investor is protected from market shocks in other areas (i.e. gold or stock markets).  
 
 Most investors already have positions in these areas and so it is important to remember the benefits of diversification whenever you are looking to maximize your potential for investment returns.
 
