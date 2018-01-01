@@ -10,7 +10,7 @@ One of the things that is often missed, however, is the benefit of having a fore
 
 Given the rising popularity of forex trading, it is not surprising to see a growing number of forex brokers available to offer access to these markets.  But some forex brokers are much better than others, and it is important to select only market makers that are reputable and have a long established history of success with clients.  
 
-The best forex trading account services are comprehensive in terms of the ways the allow traders to build a successful strategy and a growing account size.  You will need a reliable news feed that is accompanied by smart market research and updated trading ideas.  You will need these types of things on a regular basis in order to avoid missing trading opportunities as they develop.  
+The best **[forex trading account UK](https://www.home.saxo/en-gb/products/forex)** services are comprehensive in terms of the ways the allow traders to build a successful strategy and a growing account size.  You will need a reliable news feed that is accompanied by smart market research and updated trading ideas.  You will need these types of things on a regular basis in order to avoid missing trading opportunities as they develop.  
 
 **Investment Diversification in Assets**
 
