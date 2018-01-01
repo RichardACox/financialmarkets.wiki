@@ -1,4 +1,7 @@
 ![](http://www.aafxtrading.com/wp-content/uploads/2015/12/forexdemoaccount.jpg)
+
+### Financial Markets: Trading a Forex Demo Account
+
 The financial markets had an interesting run in 2017, and one that many traders and investors did not fully anticipate.  The stock market hit consistent highs with almost nothing posted in bearish declines on the year.  
 
 But there are **[other markets that manage to fall under the radar](http://gold-traders.com/forex-markets-ecb-policy-sends-euro-lower/)** during the period, and it is now looking as though there are significant opportunities to make gains when trading foreign exchange in the months and quarters ahead.
