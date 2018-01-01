@@ -1,6 +1,6 @@
 The financial markets had an interesting run in 2017, and one that many traders and investors did not fully anticipate.  The stock market hit consistent highs with almost nothing posted in bearish declines on the year.  
 
-But there are other markets that managed to fall under the radar during the period, and it is now looking as though there are significant opportunities to make gains when trading foreign exchange in the months and quarters ahead.
+But there are **[other markets that manage to fall under the radar](http://gold-traders.com/forex-markets-ecb-policy-sends-euro-lower/)** during the period, and it is now looking as though there are significant opportunities to make gains when trading foreign exchange in the months and quarters ahead.
 
 Since we do not yet know what the dominant financial market trends of 2018 will be, it is critical for new traders and investors to begin with in their trading careers.  Until these yearly trends become more obvious and apparent, it is a good idea to develop a system using virtual currency but still provides access to live financial market conditions.
 
