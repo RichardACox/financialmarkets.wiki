@@ -2,7 +2,7 @@
 
 ### UK Markets: Benefits of Forex Trading Accounts
 
-The financial market offers investors many valuable opportunities from time to time.  But the surest way of maximizing the number of those opportunities that come to light is to have a broad number of asset investments in your portfolio.  This is also referred to as portfolio diversification, and it means that you are more likely to be protected against market shocks in the future.  
+The financial market offers investors many valuable opportunities from time to time.  But the surest way of maximizing the number of those opportunities that come to light is to **[have a broad number of assets in your portfolio](http://www.dividend-investments.com/2017/02/25/world-economy-trump-first-100-days-stock-market/)**.  This is also referred to as portfolio diversification, and it means that you are more likely to be protected against market shocks in the future.  
 
 One of the things that is often missed, however, is the benefit of having a forex trading account.  There are many situations in which the best strategy option can be found in the currency markets, and these opportunities are often missed when investors only focus on the traditional assets (which can be found in examples like stocks and bonds).  
 
